@@ -1,0 +1,5 @@
+/* Lines that exceed their section's [limit=N] - background applied via plugin settings */
+.cm-line.section-limit-exceeded {
+  /* Fallback; plugin injects custom color/opacity from settings */
+  background: color-mix(in srgb, var(--background-modifier-error) 12%, transparent);
+}
